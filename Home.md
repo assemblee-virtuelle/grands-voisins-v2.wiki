@@ -30,5 +30,14 @@ L’application pourrait constituer un support pour l’empathy lab .. Pour le w
 
 Je pense par ailleurs qu’elle pourrait intéresser Alternatiba, qui ne s’attendait pas forcément à ce qu’on ait un outil opérationnel si rapidement, sur une solution technique qu’ils n’avaient pas envisagée et qu’on n’avait peu communiqué …
 
+#Next steps possibles 
+
+- Gérer l'interopérabnilité avec le LOD, WPLDP etc.
+- On pourrait envisager d'intgérer markdown, voire wisiwig
+- Il faudrait enrichir le modèle de données PAIR, pour intégrer notamment les documents.
+- Une prochaine étape pourrait également être d’intégrer OSM / leaflet pour géolocaliser les PAIRs worldwide.
+- La gestion des authentifications et des droits peut être gérée à partir des graphes nommés ce qui peut apporter je crois d’après ce que me racontait JM, une flexibilité et une précision intéressantes. On pourrait envisager d’avancer sur l’intégration de la gestion des authentifications et des droits nativement dans SF …
+
+
 # Installation
 ??
