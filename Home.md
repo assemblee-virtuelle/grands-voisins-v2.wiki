@@ -1,6 +1,6 @@
 Welcome to the grands-voisins-v2 wiki!
 
-#Modèle sémantique de concepts du cas d'usage Grands Voisins
+## Modèle sémantique de concepts du cas d'usage Grands Voisins
 
 L'ensemble des documents sont accessibles [depuis ce lien](https://docs.google.com/presentation/d/1QSrgwbwOLcRWIyaZcZcSlXUY1X46yNKBlTY-4EXRN0I/edit?usp=sharing)
 
