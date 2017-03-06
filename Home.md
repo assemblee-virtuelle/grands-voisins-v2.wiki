@@ -8,6 +8,9 @@ Le modèle sémantique de concepts [se trouve ici](https://docs.google.com/prese
 
 Les règles métiers [se trouvent ici](https://docs.google.com/presentation/d/1HqeMWIFW5j5z2W4OL3n4zGmf0alLn7N9GjQCzTwN10I/edit?usp=sharing)
 
+Les spec de formulaires [se trouvent ici](https://docs.google.com/spreadsheets/d/1geFLEGsWucfTyVq4y0ngCwjYROnJX2eMEiqjCY07iDQ/edit?usp=sharing)
+
+
 #Autres cas d'usages possibles 
 L’application développée pour les grands voisins est intéressante à plusieurs titres :
 Elle est basée sur SF et l’ontologie PAIR
