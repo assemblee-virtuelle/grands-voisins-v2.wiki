@@ -1,3 +1,8 @@
+# Liens
+L'ontologie et les spécifications de formulaires, et d'autres requêtes, sont ici:
+https://github.com/assemblee-virtuelle/assemblee-virtuelle.github.io/tree/master/grands-voisins-v2
+
+# récupérer les données d'une personne
 Exemple de requête sparql pour récupérer les données d'une personne + ses PAIRs avant de les afficher sur la carto.
 ```
 PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
